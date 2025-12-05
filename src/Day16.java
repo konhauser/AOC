@@ -107,4 +107,4 @@ class node{
     public int hashCode() {
         return 141*141*y + 3*x + dr + dc;
     }
-}            System.out.println(curr.y + " " + curr.x);
+}
