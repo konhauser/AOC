@@ -18,12 +18,20 @@ int main() {
 		int value = stoi(s.substr(1));
 		cout << value << "\n";
 		if(s[0] == 'L'){
-			dial = (dial - value) % 100;
+			//dial = (dial - value) % 100;
+			for(int i = 0; i < value; i++){
+				dial = (dial - 1) % 100;
+				if(dial == 0) cnt++;
+			}
 		}
 		else{
-			dial = (dial + value) % 100;
+			//dial = (dial + value) % 100;
+			for(int i = 0; i < value; i++){
+				dial = (dial + 1) % 100;
+				if(dial == 0) cnt++;		
+			}
 		}
-		if(dial == 0) cnt++;	
+		//if(dial == 0) cnt++;	
 	}
 cout << "cnt: " << cnt << "\n";
 return 0;
